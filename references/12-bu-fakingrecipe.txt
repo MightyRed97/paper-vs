@@ -1,0 +1,6 @@
+[12] Bu, Y., Sheng, Q., Cao, J., Qi, P., Wang, D., Li, J., 2024. FakingRecipe: Detecting fake news on short video platforms from the perspective of creative process. In: Proceedings of the 32nd ACM International Conference on Multimedia, pp. 1351–1360.
+
+The PDF is not included in this repository: the copy used for the paper carries ACM's notice, which permits personal or classroom use only.
+Read it at:
+- https://doi.org/10.1145/3664647.3680663
+- https://arxiv.org/abs/2407.16670

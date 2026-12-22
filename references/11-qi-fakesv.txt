@@ -1,0 +1,6 @@
+[11] Qi, P., Bu, Y., Cao, J., Ji, W., Shui, R., Xiao, J., et al., 2023. FakeSV: A multimodal benchmark with rich social context for fake news detection on short video platforms. In: Proceedings of the AAAI Conference on Artificial Intelligence 37 (12), pp. 14444–14452.
+
+The PDF is not included in this repository: the arXiv copy used for the paper is under arXiv's non-exclusive distribution licence, which does not permit redistribution.
+Read it at:
+- https://doi.org/10.1609/aaai.v37i12.26689
+- https://arxiv.org/abs/2211.10973

@@ -1,0 +1,6 @@
+[14] Qi, P., Yan, Z., Hsu, W., Lee, M.L., 2024. SNIFFER: Multimodal large language model for explainable out-of-context misinformation detection. In: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pp. 13052–13062.
+
+The PDF is not included in this repository: the arXiv copy used for the paper is under arXiv's non-exclusive distribution licence, which does not permit redistribution.
+Read it at:
+- https://doi.org/10.1109/CVPR52733.2024.01240
+- https://arxiv.org/abs/2403.03170

@@ -1,0 +1,3 @@
+Zhou, Wengang; Lu, Yijuan; Li, Houqiang; Song, Yibing; Tian, Qi. Spatial coding for large scale partial-duplicate web image search. Proceedings of the 18th ACM international conference on Multimedia, 2010, pp. 511-520.
+DOI: https://doi.org/10.1145/1873951.1874019
+Verified via the Crossref REST API (2026-12-18). Not open access (publisher download refused or paywalled); cited from the publisher record.

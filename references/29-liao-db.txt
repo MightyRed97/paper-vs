@@ -1,0 +1,6 @@
+[29] Liao, M., Wan, Z., Yao, C., Chen, K., Bai, X., 2020. Real-time scene text detection with differentiable binarization. In: Proceedings of the AAAI Conference on Artificial Intelligence 34 (7), pp. 11474–11481.
+
+The PDF is not included in this repository: the arXiv copy used for the paper is under arXiv's non-exclusive distribution licence, which does not permit redistribution, and it carries AAAI's notice "All rights reserved".
+Read it at:
+- https://doi.org/10.1609/aaai.v34i07.6812
+- https://arxiv.org/abs/1911.08947

@@ -1,0 +1,6 @@
+[34] Radenović, F., Tolias, G., Chum, O., 2019. Fine-tuning CNN image retrieval with no human annotation. IEEE Transactions on Pattern Analysis and Machine Intelligence 41 (7), 1655–1668.
+
+The PDF is not included in this repository: the arXiv copy used for the paper is under arXiv's non-exclusive distribution licence, which does not permit redistribution.
+Read it at:
+- https://doi.org/10.1109/TPAMI.2018.2846566
+- https://arxiv.org/abs/1711.02512

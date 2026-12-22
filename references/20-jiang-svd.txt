@@ -1,0 +1,5 @@
+[20] Jiang, Q.-Y., He, Y., Li, G., Lin, J., Li, L., Li, W.-J., 2019. SVD: A large-scale short video dataset for near-duplicate video retrieval. In: Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV), pp. 5280–5288.
+
+The PDF is not included in this repository: the Computer Vision Foundation's open access copy states no licence that permits redistribution.
+Read it at:
+- https://doi.org/10.1109/ICCV.2019.00538

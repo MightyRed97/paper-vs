@@ -1,0 +1,6 @@
+[21] He, S., Yang, X., Jiang, C., Liang, G., Zhang, W., Pan, T., et al., 2022. A large-scale comprehensive dataset and copy-overlap aware evaluation protocol for segment-level video copy detection. In: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pp. 21054–21063.
+
+The PDF is not included in this repository: the Computer Vision Foundation's open access copy states no licence that permits redistribution.
+Read it at:
+- https://doi.org/10.1109/CVPR52688.2022.02041
+- https://arxiv.org/abs/2203.02654

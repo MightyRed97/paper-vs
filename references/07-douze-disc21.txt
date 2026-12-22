@@ -1,0 +1,5 @@
+[7] Douze, M., Tolias, G., Pizzi, E., Papakipos, Z., Chanussot, L., Radenovic, F., et al., 2021. The 2021 image similarity dataset and challenge. arXiv preprint arXiv:2106.09672.
+
+The PDF is not included in this repository: the arXiv copy used for the paper is under arXiv's non-exclusive distribution licence, which does not permit redistribution.
+Read it at:
+- https://arxiv.org/abs/2106.09672

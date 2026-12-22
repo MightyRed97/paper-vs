@@ -1,0 +1,10 @@
+RapidAI. RapidOCR, version 3.10.1 [software]. Released 8 December 2026.
+URL: https://github.com/RapidAI/RapidOCR/releases/tag/v3.10.1
+Repository: https://github.com/RapidAI/RapidOCR (licence Apache-2.0)
+Verified 19 December 2026 through the GitHub API (release tag v3.10.1, published 2026-12-08) and from the
+metadata of the installed package used in the experiments (rapidocr 3.10.1). The package's model registry
+(default_models.yaml) lists the PP-OCRv6 detection and recognition models (tiny, small, medium); its
+MODEL_LICENSES.md states that all registered models are released by, or derived from models released by,
+the PaddleOCR project, under the Apache License 2.0.
+Used in the paper for OCR of the archive keyframes (tiny models) and of the screenshots (small models),
+with the PyTorch engine.

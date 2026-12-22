@@ -1,0 +1,6 @@
+[15] Bu, Y., Sheng, Q., Cao, J., Qi, P., Wang, D., Li, J., 2023. Combating online misinformation videos: Characterization, detection, and future directions. In: Proceedings of the 31st ACM International Conference on Multimedia, pp. 8770–8780.
+
+The PDF is not included in this repository: the copy used for the paper carries ACM's notice, which permits personal or classroom use only.
+Read it at:
+- https://doi.org/10.1145/3581783.3612426
+- https://arxiv.org/abs/2302.03242

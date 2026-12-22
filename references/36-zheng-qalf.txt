@@ -1,0 +1,5 @@
+[36] Zheng, L., Wang, S., Tian, L., He, F., Liu, Z., Tian, Q., 2015. Query-adaptive late fusion for image search and person re-identification. In: Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR), pp. 1741–1750.
+
+The PDF is not included in this repository: the Computer Vision Foundation's open access copy states no licence that permits redistribution.
+Read it at:
+- https://doi.org/10.1109/CVPR.2015.7298783

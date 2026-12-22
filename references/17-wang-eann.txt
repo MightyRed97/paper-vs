@@ -1,0 +1,3 @@
+Wang, Yaqing; Ma, Fenglong; Jin, Zhiwei; Yuan, Ye; Xun, Guangxu; Jha, Kishlay; Su, Lu; Gao, Jing. EANN. Proceedings of the 24th ACM SIGKDD International Conference on Knowledge Discovery &amp; Data Mining, 2018, pp. 849-857.
+DOI: https://doi.org/10.1145/3219819.3219903
+Verified via the Crossref REST API (2026-12-18). Not open access (publisher download refused or paywalled); cited from the publisher record.

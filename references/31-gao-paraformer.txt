@@ -1,0 +1,6 @@
+[31] Gao, Z., Zhang, S., McLoughlin, I., Yan, Z., 2022. Paraformer: Fast and accurate parallel Transformer for non-autoregressive end-to-end speech recognition. In: Proceedings of Interspeech 2022, pp. 2063–2067.
+
+The PDF is not included in this repository: the ISCA Archive copy states no licence that permits redistribution.
+Read it at:
+- https://doi.org/10.21437/Interspeech.2022-9996
+- https://arxiv.org/abs/2206.08317

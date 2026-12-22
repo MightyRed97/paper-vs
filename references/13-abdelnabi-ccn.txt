@@ -1,0 +1,6 @@
+[13] Abdelnabi, S., Hasan, R., Fritz, M., 2022. Open-domain, content-based, multi-modal fact-checking of out-of-context images via online resources. In: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pp. 14920–14929.
+
+The PDF is not included in this repository: the arXiv copy used for the paper is under arXiv's non-exclusive distribution licence, which does not permit redistribution.
+Read it at:
+- https://doi.org/10.1109/CVPR52688.2022.01452
+- https://arxiv.org/abs/2112.00061

@@ -1,0 +1,3 @@
+Fischler, Martin A.; Bolles, Robert C.. Random sample consensus. Communications of the ACM, 1981, vol. 24, no. 6, pp. 381-395.
+DOI: https://doi.org/10.1145/358669.358692
+Verified via the Crossref REST API (2026-12-18). Not open access (publisher download refused or paywalled); cited from the publisher record.

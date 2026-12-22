@@ -1,0 +1,9 @@
+Jiang, Yu-Gang; Jiang, Yudong; Wang, Jiajun. VCDB: A Large-Scale Database for Partial Copy Detection in Videos. Lecture Notes in Computer Science, 2014, pp. 357-371.
+DOI: https://doi.org/10.1007/978-3-319-10593-2_24
+Verified via the Crossref REST API (2026-12-18). Not open access (publisher download refused or paywalled); cited from the publisher record.
+Abstract (Springer page, downloaded 2026-12-18): “we introduce a large-scale video copy database (VCDB) with over 100,000 Web videos, containing more than 9,000 copied segment pairs found through careful manual annotation.”
+
+Added 19 December 2026: the book record (Crossref, DOI 10.1007/978-3-319-10593-2) names the editors
+D. Fleet, T. Pajdla, B. Schiele and T. Tuytelaars and the subtitle "13th European Conference, Zurich,
+Switzerland, September 6-12, 2014, Proceedings, Part IV"; Springer's page of the book gives
+"LNCS, volume 8692".

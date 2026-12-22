@@ -1,0 +1,6 @@
+[26] Moreira, D., Bharati, A., Brogan, J., Pinto, A., Parowski, M., Bowyer, K.W., et al., 2018. Image provenance analysis at scale. IEEE Transactions on Image Processing 27 (12), 6109–6123.
+
+The PDF is not included in this repository: the arXiv copy used for the paper is under arXiv's non-exclusive distribution licence, which does not permit redistribution.
+Read it at:
+- https://doi.org/10.1109/TIP.2018.2865674
+- https://arxiv.org/abs/1801.06510

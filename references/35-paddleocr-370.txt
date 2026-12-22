@@ -1,0 +1,6 @@
+PaddlePaddle Authors. PaddleOCR, version 3.7.0, with the PP-OCRv6 models [software]. Released 11 June 2026.
+URL: https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.7.0
+Repository: https://github.com/PaddlePaddle/PaddleOCR (licence Apache-2.0)
+Verified 19 December 2026 through the GitHub API: the release notes of v3.7.0 (published 2026-06-11) list
+"Release PP-OCRv6" (Chinese: "发布 PP-OCRv6"); no earlier release mentions PP-OCRv6.
+Cited as the source of the PP-OCRv6 models that RapidOCR 3.10.1 distributes.

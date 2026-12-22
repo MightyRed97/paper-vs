@@ -1,0 +1,6 @@
+[22] He, S., He, Y., Lu, M., Jiang, C., Yang, X., Qian, F., et al., 2023. TransVCL: Attention-enhanced video copy localization network with flexible supervision. In: Proceedings of the AAAI Conference on Artificial Intelligence 37 (1), pp. 799–807.
+
+The PDF is not included in this repository: the arXiv copy used for the paper is under arXiv's non-exclusive distribution licence, which does not permit redistribution, and it carries AAAI's notice "All rights reserved".
+Read it at:
+- https://doi.org/10.1609/aaai.v37i1.25158
+- https://arxiv.org/abs/2211.13090

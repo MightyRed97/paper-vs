@@ -1,0 +1,5 @@
+[27] Du, Y., Li, C., Guo, R., Yin, X., Liu, W., Zhou, J., et al., 2020. PP-OCR: A practical ultra lightweight OCR system. arXiv preprint arXiv:2009.09941.
+
+The PDF is not included in this repository: the arXiv copy used for the paper is under arXiv's non-exclusive distribution licence, which does not permit redistribution.
+Read it at:
+- https://arxiv.org/abs/2009.09941

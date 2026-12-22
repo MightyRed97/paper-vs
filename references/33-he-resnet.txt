@@ -1,0 +1,6 @@
+[33] He, K., Zhang, X., Ren, S., Sun, J., 2016. Deep residual learning for image recognition. In: Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR), pp. 770–778.
+
+The PDF is not included in this repository: the Computer Vision Foundation's open access copy states no licence that permits redistribution.
+Read it at:
+- https://doi.org/10.1109/CVPR.2016.90
+- https://arxiv.org/abs/1512.03385

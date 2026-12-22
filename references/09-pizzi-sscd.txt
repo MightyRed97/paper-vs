@@ -1,0 +1,6 @@
+[9] Pizzi, E., Roy, S.D., Ravindra, S.N., Goyal, P., Douze, M., 2022. A self-supervised descriptor for image copy detection. In: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pp. 14512–14522.
+
+The PDF is not included in this repository: the arXiv copy used for the paper is under arXiv's non-exclusive distribution licence, which does not permit redistribution.
+Read it at:
+- https://doi.org/10.1109/CVPR52688.2022.01413
+- https://arxiv.org/abs/2202.10261
